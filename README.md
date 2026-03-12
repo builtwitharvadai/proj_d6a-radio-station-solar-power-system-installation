@@ -1,0 +1,2 @@
+# proj_d6a-radio-station-solar-power-system-installation
+A comprehensive solar power system installation project for a radio station, including supply and installation of 23.6kW solar panels, 11kVA hybrid inverter, 60kWh lithium battery storage, and all necessary accessories. The system will provide reliable renewable energy to power radio station operations with backup battery storage for continuous bro
